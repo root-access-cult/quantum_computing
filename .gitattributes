@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+*.py   text
+*.sh   text eol=lf
+*.qasm text
+*.md   text
+*.ipynb linguist-documentation
+
+*.png  binary
+*.jpg  binary
+*.pdf  binary
