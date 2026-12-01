@@ -1,0 +1,2 @@
+[31m✗ comando non trovato:[39m pip
+[33m  forse: [39mpipewire-aes67 pipewire-avb pipewire-pulse
