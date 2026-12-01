@@ -1,2 +1,23 @@
-[31m✗ comando non trovato:[39m pip
-[33m  forse: [39mpipewire-aes67 pipewire-avb pipewire-pulse
+contourpy==1.4.0
+cycler==0.12.1
+dill==0.4.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+mpmath==1.3.0
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pydot==4.0.1
+pylatexenc==2.11
+pyparsing==3.3.3
+python-dateutil==4.0.0
+qiskit==2.6.2
+rustworkx==0.18.1
+scipy==1.18.1
+seaborn==0.13.2
+stevedore==5.10.0
+sympy==1.14.0
+typing_extensions==4.16.0
+tzdata==2026.6
