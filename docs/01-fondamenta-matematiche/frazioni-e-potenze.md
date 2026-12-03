@@ -1,10 +1,3 @@
----
-fase: 1
-stato: completo
-fonti: [sessione-tutor-2026-12-01]
-ultima-revisione: 2026-12-02
----
-
 # Frazioni e potenze
 
 ## Obiettivo
@@ -31,18 +24,6 @@ Il 7 resta, i numeratori si sommano. Errore tipico: sommare anche i denominatori
 Non è `(1+1)/(4+4) = 2/8`: la potenza è moltiplicazione ripetuta, non somma. Regola: **`(1/n)^2 = 1/n^2`**.
 
 Controllo di sanità: se `0 < x < 1`, allora `x^2 < x`. `1/16 < 1/4` ✓. Se il quadrato risulta più grande dell'originale, c'è un errore.
-
-### 3. L'errore da non fare (la mia cicatrice)
-
-Nella sessione del 2026-12-01 ho sbagliato così:
-
-    1/16 + 1/16 = 1/32   ✗   (ho sommato anche il denominatore)
-
-La correzione, con la regola del punto 1 (il denominatore è il nome, resta):
-
-    1/16 + 1/16 = 2/16 = 1/8   ✓
-
-Perché è sbagliato `1/32`: aggiungere due fette positive non può produrre una fetta **più piccola** di quella di partenza. Il controllo di sanità — "sto aggiungendo, quindi deve crescere" — l'ho già usato bene in `1/7+1/7=2/7`; devo solo applicarlo sempre, non a intermittenza.
 
 ### 4. La radice quadrata come operazione inversa
 
@@ -80,9 +61,3 @@ Questo `1/√2` è l'ampiezza dello stato `|+⟩ = (|0⟩ + |1⟩)/√2`, quello
 - Quando ho visto `2x^2 = 1`, per un attimo ho scritto `x = 1`: come mai la x "scompare" così facilmente quando la tratto come simbolo? (Sospetto: la x non è ancora un numero per me, è un segnaposto. Da allenare.)
 - `(1/4)^2 + (1/4)^2`: la prima volta ho tenuto il quadrato "fuori"; la seconda volta ho aggiunto i denominatori. Due errori diversi sullo stesso esercizio — quale dei due è più pericoloso in un contesto quantistico? (Risposta che mi aspetto: sommare i denominatori, perché produce un risultato "plausibile" ma sbagliato, mentre l'altro si becca col controllo di sanità.)
 - La regola `x = 1/√n`: vale solo per n esiti equiprobabili. E se gli esiti non fossero equiprobabili? (Anticipo: servirà un modulo su ampiezze non uniformi, probabilmente in Fase 2.)
-
-## Collegamenti
-
-- **Modulo successivo**: `numeri-complessi-modulo.md` — perché il modulo di un numero complesso usa le stesse operazioni (`a^2 + b^2`, prodotto di coniugati `(a+i)(a-i) = a^2 + 1`)
-- **Applicazione diretta**: `qasm/examples/01-hadamard.qasm` — i coefficienti `1/√2` di `|+⟩` sono esattamente la formula `x = 1/√n` con `n=2`
-- **Fase 2**: `docs/02-meccanica-quantistica/postulati.md` — la regola di Born è "somma di quadrati = 1", che è ciò che questo modulo ha costruito da zero
