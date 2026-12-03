@@ -25,7 +25,7 @@ Regola: se un file del repo, una lezione di Qwen o un esercizio non è qui dentr
 
 **Criterio di uscita della fase**: sai derivare a mano le ampiezze di `|+⟩ = (1/√2, 1/√2)^T`, verificarne la normalizzazione `|α|² + |β|² = 1`, e sai calcolare `|a+bi|² = a² + b²` per ampiezze complesse.
 
-| # | Modulo | File repo | Stato | Cosa fa Qwen | Cosa faccio io |
+| # | Modulo | File repo | Stato | Cosa fa Qwen | Cosa fa Deepseek |
 |---|---|---|---|---|---|
 | 1.1 | Frazioni, potenze, normalizzazione `x=1/√n` | `docs/01-fondamenta-matematiche/frazioni-e-potenze.md` | ✅ completo | — | — |
 | 1.2 | Algebra lineare minima... | `docs/01-fondamenta-matematiche/algebra-lineare.md` | ✅ completo (sotto-moduli A+B) | — | — |
@@ -95,22 +95,3 @@ Regola: se un file del repo, una lezione di Qwen o un esercizio non è qui dentr
 3. **Qwen riceve il link alla roadmap** e sa su quale modulo fare lezione. Se propone altro, tu rispondi "non è in roadmap".
 4. **Il repo non anticipa la roadmap.** Niente file che non sono qui dentro. I file "rinviati" restano ma con `stato: rinviato-fase4`.
 5. **I file `.qasm` si aprono solo in Fase 3.** Prima sono segnaposto vuoti, e vanno bene così.
-
----
-
-## Prossime azioni (in ordine)
-
-1. **Ora**: chiudere il modulo 1.2 con Qwen (algebra lineare, sotto-modulo B: modulo al quadrato e regola di Born).
-2. **Poi**: passare a 1.3 (notazione di Dirac) con Qwen, e io verifico.
-3. **Non prima di 1.3**: toccare `qasm/examples/`.
-4. **Non prima di Fase 3**: aprire `qasm/examples/01-hadamard.qasm`.
-
----
-
-## Cosa è cambiato rispetto a prima
-
-- Il file `cat-state.qasm` diventa `w-state.qasm` (Qwen aveva ragione: GHZ e cat-state sono lo stesso stato, W è diverso).
-- I moduli di fisica classica/Schrödinger/Fourier sono spostati in Fase 4 (non servono per i circuiti).
-- `numeri-complessi-fourier.md` non è "modulo successivo" ad algebra lineare: è Fase 4.
-- Aggiunto `dirac-prodotto-interno.md` e `matrici-2x2.md` e `tensoriale.md` come moduli espliciti di Fase 1.
-- `bell-e-entanglement.md` è un file nuovo di Fase 2, che prima non c'era.
