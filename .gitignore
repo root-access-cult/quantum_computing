@@ -33,11 +33,3 @@ resources/**/*.epub
 .env
 *.token
 
-
-# Vecchio venv creato per errore nella root (rimosso)
-bin/
-lib/
-lib64/
-include/
-pyvenv.cfg
-share/
