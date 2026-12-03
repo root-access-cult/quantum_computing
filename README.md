@@ -1,7 +1,6 @@
 # Quantum Computing — Percorso personale
 
 Piano di studi per meccanica quantistica + OpenQASM 3.
-Struttura allineata alle 4 fasi del piano (vedi `docs/00-roadmap.md`).
 
 ## Mappa rapida
 
@@ -15,7 +14,7 @@ Struttura allineata alle 4 fasi del piano (vedi `docs/00-roadmap.md`).
 
 ## Stato attuale
 
-- [ ] Fase 1 — Fondamenta
+- [x] Fase 1 — Fondamenta
 - [ ] Fase 2 — Meccanica quantistica
 - [ ] Fase 3 — QASM
 - [ ] Fase 4 — Progetti
