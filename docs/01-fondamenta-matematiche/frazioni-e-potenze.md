@@ -25,7 +25,7 @@ Non è `(1+1)/(4+4) = 2/8`: la potenza è moltiplicazione ripetuta, non somma. R
 
 Controllo di sanità: se `0 < x < 1`, allora `x^2 < x`. `1/16 < 1/4` ✓. Se il quadrato risulta più grande dell'originale, c'è un errore.
 
-### 4. La radice quadrata come operazione inversa
+### 3. La radice quadrata come operazione inversa
 
 Se so che `x^2 = k` (con `k ≥ 0`), allora `x = √k`: la radice è l'operazione che "disfa" il quadrato.
 
