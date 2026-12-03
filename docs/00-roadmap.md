@@ -17,7 +17,7 @@ Regola: se un file del repo, una lezione di Qwen o un esercizio non è qui dentr
 ## Stato attuale
 
 - **Fase corrente**: 1
-- **Modulo corrente**: 1.3 (notazione di Dirac, prodotto interno ⟨u|v⟩)
+- **Modulo corrente**: 1.4 (matrici 2×2 e porte logiche)
 
 ---
 
@@ -29,7 +29,7 @@ Regola: se un file del repo, una lezione di Qwen o un esercizio non è qui dentr
 |---|---|---|---|---|---|
 | 1.1 | Frazioni, potenze, normalizzazione `x=1/√n` | `docs/01-fondamenta-matematiche/frazioni-e-potenze.md` | ✅ completo | — | — |
 | 1.2 | Algebra lineare minima... | `docs/01-fondamenta-matematiche/algebra-lineare.md` | ✅ completo (sotto-moduli A+B) | — | — |
-| 1.3 | Notazione di Dirac, prodotto interno `⟨u\|v⟩` | `docs/01-fondamenta-matematiche/dirac-prodotto-interno.md` | ⬜ da fare | Lezione su `⟨u\|v⟩`, bra/ket, ortonormalità di `\|0⟩, \|1⟩` | Verifica |
+| 1.3 | Notazione di Dirac, prodotto interno ⟨u\|v⟩ | `docs/01-fondamenta-matematiche/dirac-prodotto-interno.md` | ✅ completo | — | — |
 | 1.4 | Matrici 2×2: azione su vettore, unitarie, hermitiane | `docs/01-fondamenta-matematiche/matrici-2x2.md` | ⬜ da fare | Lezione su matrici, X, H, verifica unitarietà | Verifica |
 | 1.5 | Prodotto tensorale `⊗` | `docs/01-fondamenta-matematiche/tensoriale.md` | ⬜ da fare | Lezione su `\|0⟩⊗\|1⟩`, ordine componenti | Verifica |
 | 1.6 | Numeri complessi a fondo (forma polare, argomento) | `docs/01-fondamenta-matematiche/numeri-complessi-fourier.md` | ⬜ da fare | Solo se serve in Fase 2 (sfera di Bloch) | Verifica |
