@@ -28,6 +28,7 @@ resources/**/*.epub
 .idea/
 .DS_Store
 *.swp
+.un~
 
 # Segreti
 .env
