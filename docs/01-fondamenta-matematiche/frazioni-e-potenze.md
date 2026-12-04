@@ -1,3 +1,10 @@
+---
+fase: 1
+stato: completo
+fonti: [sessione-qwen-2026-12-01]
+ultima-revisione: 2026-12-04
+---
+
 # Frazioni e potenze
 
 ## Obiettivo
@@ -29,9 +36,9 @@ Controllo di sanità: se `0 < x < 1`, allora `x^2 < x`. `1/16 < 1/4` ✓. Se il 
 
 Se so che `x^2 = k` (con `k ≥ 0`), allora `x = √k`: la radice è l'operazione che "disfa" il quadrato.
 
-    x^2 = 1/9  →  x = √(1/9) = √1/√4... no: √9 = 3, quindi x = 1/3
+    x^2 = 1/9  →  x = √(1/9) = √1/√9 = 1/3
 
-(la radice entra sopra e sotto: `√(1/9) = √1 / √9 = 1/3`).
+(la radice entra sopra e sotto separatamente).
 
 **Formula generale derivata in sessione.** Se `n` copie uguali di `x^2` fanno 1:
 
@@ -41,6 +48,18 @@ Se so che `x^2 = k` (con `k ≥ 0`), allora `x = √k`: la radice è l'operazion
     x = 1/√n
 
 Verifiche fatte: `n=4 → x=1/2`, `n=9 → x=1/3`, `n=16 → x=1/4`. Tutte tornano alla bilancia.
+
+## L'errore da non fare (la mia cicatrice)
+
+Nella sessione del 2026-12-01 ho sbagliato così:
+
+    1/16 + 1/16 = 1/32   ✗   (ho sommato anche il denominatore)
+
+La correzione, con la regola del punto 1 (il denominatore è il nome, resta):
+
+    1/16 + 1/16 = 2/16 = 1/8   ✓
+
+Perché è sbagliato `1/32`: aggiungere due fette positive non può produrre una fetta **più piccola** di quella di partenza. Il controllo di sanità — "sto aggiungendo, quindi deve crescere" — l'ho già usato bene in `1/7+1/7=2/7`; devo solo applicarlo sempre, non a intermittenza.
 
 ## Esempi verificabili
 
@@ -61,3 +80,9 @@ Questo `1/√2` è l'ampiezza dello stato `|+⟩ = (|0⟩ + |1⟩)/√2`, quello
 - Quando ho visto `2x^2 = 1`, per un attimo ho scritto `x = 1`: come mai la x "scompare" così facilmente quando la tratto come simbolo? (Sospetto: la x non è ancora un numero per me, è un segnaposto. Da allenare.)
 - `(1/4)^2 + (1/4)^2`: la prima volta ho tenuto il quadrato "fuori"; la seconda volta ho aggiunto i denominatori. Due errori diversi sullo stesso esercizio — quale dei due è più pericoloso in un contesto quantistico? (Risposta che mi aspetto: sommare i denominatori, perché produce un risultato "plausibile" ma sbagliato, mentre l'altro si becca col controllo di sanità.)
 - La regola `x = 1/√n`: vale solo per n esiti equiprobabili. E se gli esiti non fossero equiprobabili? (Anticipo: servirà un modulo su ampiezze non uniformi, probabilmente in Fase 2.)
+
+## Collegamenti
+
+- **Modulo successivo**: `algebra-lineare.md` — il `1/√2` diventa ampiezza del qubit `|+⟩`, e si aggiungono le ampiezze complesse con `|a+bi|²`
+- **Applicazione QASM**: `qasm/examples/01-hadamard.qasm` — i coefficienti `1/√2` di `|+⟩` sono esattamente la formula `x = 1/√n` con `n=2`
+- **Fase 2**: `docs/02-meccanica-quantistica/postulati.md` — la regola di Born è "somma di quadrati = 1", costruita qui

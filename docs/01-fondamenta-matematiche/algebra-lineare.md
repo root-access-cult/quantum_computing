@@ -1,36 +1,105 @@
-# Appunti di Algebra Lineare
+---
+fase: 1
+stato: completo
+fonti: [sessione-qwen-2026-12-02]
+ultima-revisione: 2026-12-04
+---
 
-L'algebra lineare è un ramo della matematica che studia vettori, spazi vettoriali e trasformazioni lineari.
+# Algebra lineare minima per i qubit
 
-## 1. Vettori
+## Obiettivo
 
-Un vettore è una quantità che ha sia direzione che magnitudine. Nell'algebra lineare, i vettori sono spesso rappresentati come elementi di uno spazio vettoriale.
+Saper rappresentare uno stato quantistico come **vettore colonna** di numeri complessi, calcolare il **modulo al quadrato** `|a+bi|² = a² + b²` di un'ampiezza, e verificare la **regola di Born** `|α|² + |β|² = 1` per uno stato normalizzato. Niente Fourier, niente algebra astratta: solo ciò che serve per i qubit.
 
-* **Esempio numerico (in $\mathbb{R}^{3}$):** Il vettore $\mathbf{v} = (2, -1, 4)$ indica uno spostamento nello spazio di $2$ unità lungo l'asse $x$, $-1$ lungo $y$ e $4$ lungo $z$.
-* **Esempio pratico:** La **velocità del vento** (es. $30\text{ km/h}$ verso nord-est), perché per descriverla servono sia l'intensità (magnitudine) sia la direzione.
+## Concetti chiave
 
-### Operazioni principali (esempio nel piano $\mathbb{R}^2$)
-Dati due vettori $\mathbf{u} = (3, 1)$ e $\mathbf{v} = (1, 2)$:
+### 1. Vettori colonna per i qubit
 
-* **Somma tra vettori:** si sommano le componenti corrispondenti, ottenendo la diagonale del parallelogramma.
-  $$\mathbf{u} + \mathbf{v} = (3 + 1,\; 1 + 2) = (4, 3)$$
-* **Modulo (o norma):** indica la lunghezza del vettore e si calcola con il teorema di Pitagora.
-  $$\|\mathbf{u}\| = \sqrt{3^2 + 1^2} = \sqrt{10} \approx 3,16$$
-* **Prodotto scalare:** moltiplica le componenti corrispondenti e le somma, restituendo un singolo numero (se vale $0$, i vettori sono perpendicolari).
-  $$\mathbf{u} \cdot \mathbf{v} = (3 \cdot 1) + (1 \cdot 2) = 3 + 2 = 5$$
+Un vettore a due componenti si scrive in colonna:
 
-## 2. Spazi Vettoriali
+    |ψ⟩ = ( α )
+          ( β )
 
-Uno spazio vettoriale è una struttura matematica che generalizza il concetto di spazio geometrico. Gli elementi di uno spazio vettoriale sono chiamati vettori.
+con `α, β` numeri complessi. I due stati base sono:
 
-* **Lo spazio cartesiano $\mathbb{R}^2$:** È l'insieme di tutte le coppie di numeri reali $(x, y)$. Se sommi due coppie o ne moltiplichi una per un numero, ottieni sempre un'altra coppia appartenente a $\mathbb{R}^2$.
-* **Lo spazio dei polinomi $\mathcal{P}_2$:** L'insieme dei polinomi di grado al massimo $2$, come $p(x) = 3x^2 + 2x - 1$. Anche se non sembrano "frecce", puoi sommarli tra loro o moltiplicarli per un numero ottenendo sempre un polinomio dello stesso spazio.
-* **Base canonica:** In $\mathbb{R}^2$ è formata da $\mathbf{i} = (1, 0)$ e $\mathbf{j} = (0, 1)$, che permettono di costruire qualsiasi vettore tramite combinazione lineare:
-  $$\mathbf{u} = (3, 1) = 3\mathbf{i} + 1\mathbf{j}$$
+    |0⟩ = ( 1 )     |1⟩ = ( 0 )
+          ( 0 )           ( 1 )
 
-## 3. Trasformazioni Lineari
+**Esempio**: lo stato `|+⟩ = (1/√2)|0⟩ + (1/√2)|1⟩` si scrive:
 
-Una trasformazione lineare è una funzione che mappa un vettore da uno spazio vettoriale a un altro, preservando le operazioni di addizione e moltiplicazione per uno scalare.
+    |+⟩ = ( 1/√2 )
+          ( 1/√2 )
 
-* **Rotazione nel piano:** Una funzione $T: \mathbb{R}^2 \to \mathbb{R}^2$ che ruota ogni vettore di $90^\circ$ in senso antiorario, trasformando $(x, y)$ in $(-y, x)$. Ad esempio, $T(3, 1) = (-1, 3)$.
-* **Dilatazione (scaling):** Una funzione $T(\mathbf{v}) = 2\mathbf{v}$ che raddoppia la lunghezza di ogni vettore mantenendone intatta la direzione.
+### 2. Modulo al quadrato di un'ampiezza complessa
+
+Per un numero complesso `z = a + b·i` (con `a, b` reali e `i² = -1`), il **modulo al quadrato** è:
+
+    |z|² = a² + b²
+
+**Non** `(a+b)²`, **non** `a² + b²i`, **non** `1/(a²+b²)`. Solo `a² + b²`, un numero reale positivo.
+
+**Esempio 1** (fatto in sessione): `z = 3 + 4i`:
+
+    |3+4i|² = 3² + 4² = 9 + 16 = 25
+
+**Esempio 2** (fatto in sessione): `z = 5 + 12i`:
+
+    |5+12i|² = 5² + 12² = 25 + 144 = 169
+
+### 3. Regola di Born
+
+Per uno stato `|ψ⟩ = α|0⟩ + β|1⟩`, la condizione di normalizzazione è:
+
+    |α|² + |β|² = 1
+
+I due moduli al quadrato sono **le probabilità** di trovare il qubit in `|0⟩` o `|1⟩` alla misura. La somma deve fare 100%.
+
+**Esempio** (fatto in sessione): `|ψ⟩ = (1/2)|0⟩ + (√3/2)|1⟩`:
+
+    |1/2|² + |√3/2|² = 1/4 + 3/4 = 4/4 = 1  ✓
+
+Probabilità: 25% di trovare `|0⟩`, 75% di trovare `|1⟩`.
+
+### 4. Ampiezze complesse (con `i` dentro)
+
+Se l'ampiezza è complessa, il modulo al quadrato si calcola con `a² + b²` (parte reale al quadrato + coefficiente della `i` al quadrato).
+
+**Esempio** (fatto in sessione): `|ψ⟩ = (1/√2)|0⟩ + (i/√2)|1⟩`:
+
+    |α|² = |1/√2|² = 1/2
+    |β|² = |i/√2|² = 0² + (1/√2)² = 1/2
+    |α|² + |β|² = 1/2 + 1/2 = 1  ✓
+
+Probabilità: 50% di trovare `|0⟩`, 50% di trovare `|1⟩`.
+
+## L'errore da non fare (le mie cicatrici)
+
+Due errori ricorrenti emersi nelle sessioni.
+
+**Errore 1 — sommare copie perdendo una copia**:
+
+    1/16 + 1/16 = 1/32       ✗
+    1/16 + 1/16 = 2/16 = 1/8 ✓
+
+Il denominatore è il nome della cosa, non si somma. Controllo di sanità: due copie positive devono fare più di una copia sola.
+
+**Errore 2 — togliere il quadrato al modulo**:
+
+    |1/√2|² + |1/√2|² = 1/2   ✗  (calcolata una copia sola)
+    |1/√2|² + |1/√2|² = 1/2 + 1/2 = 1  ✓
+
+Anche qui: due copie di `1/2` fanno `1`, non `1/2`.
+
+**Errore 3 — "risolvere" `i`**: `i` non è un'incognita, è definita da `i² = -1`. Non si "trova il valore di i". `i = 9 - 4` non significa niente.
+
+## Domande che mi faccio
+
+- **Perché il modulo al quadrato è `a² + b²` e non `(a+b)²`?** La formula viene da `(a+bi)(a-bi) = a² - b²i² = a² + b²` (prodotto di coniugati). Da rifare a mano con un esempio concreto, perché l'ho vista ma non l'ho ancora espansa passo per passo.
+- **Quando l'ampiezza è complessa, cosa cambia nella fisica?** Probabilmente è la differenza tra stati "reali" (come `|+⟩`) e stati con fase (come `|+i⟩`). Da chiarire in Fase 2, quando arriverà la sfera di Bloch.
+- **`|a+bi|²` e probabilità**: è sempre un numero tra 0 e 1? Se sì, perché `|5+12i|² = 169` non lo è? (Risposta: perché `5+12i` non è un'ampiezza normalizzata — è solo un numero complesso. La normalizzazione `|α|²+|β|²=1` vale per stati, non per numeri complessi arbitrari.)
+
+## Collegamenti
+
+- **Modulo precedente**: `frazioni-e-potenze.md` — le frazioni, i quadrati, la derivazione di `x = 1/√n`
+- **Modulo successivo**: `dirac-prodotto-interno.md` — bra e ket, prodotto interno `⟨u|v⟩`, norma `||ψ||² = |α|² + |β|²`
+- **Fase 2**: `docs/02-meccanica-quantistica/postulati.md` — la regola di Born diventa il ponte formale tra matematica e misura

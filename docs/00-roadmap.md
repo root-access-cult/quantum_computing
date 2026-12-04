@@ -45,7 +45,7 @@ Regola: se un file del repo, una lezione di Qwen o un esercizio non è qui dentr
 | 1.6 | Numeri complessi a fondo (forma polare, argomento) | `docs/01-fondamenta-matematiche/numeri-complessi-fourier.md` | ⬜ segnaposto |
 | 1.7 | Fisica classica | `docs/01-fondamenta-matematiche/fisica-classica.md` | ⬜ segnaposto |
 
-**Nota sui segnaposto**: 1.6 e 1.7 esistono nel repo come file vuoti, ma il loro contenuto sostanziale è in Fase 4. Non vanno aperti ora; servono solo a mantenere la struttura delle cartelle.
+Nota sui segnaposto: 1.6 e 1.7 non esistono ancora nel repo. Vanno creati in Fase 4 con il loro contenuto. Non vanno aperti ora.
 
 ---
 

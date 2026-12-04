@@ -14,7 +14,7 @@ Piano di studi per meccanica quantistica + OpenQASM 3.
 
 ## Stato attuale
 
-- [x] Fase 1 — Fondamenta
+- [ ] Fase 1 — Fondamenta *(in corso, modulo 1.4)*
 - [ ] Fase 2 — Meccanica quantistica
 - [ ] Fase 3 — QASM
 - [ ] Fase 4 — Progetti
