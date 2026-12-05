@@ -1,0 +1,774 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "quantum-sampled-rule run 20261205T103306Z",
+      "identifier": "urn:uuid:4f94e7d0-5215-4fce-9584-2c5824f9b740",
+      "description": "Campionamento di un circuito prior + derivazione di kernel Thumb validati",
+      "datePublished": "2026-12-05T10:33:06.973983+00:00",
+      "license": {
+        "@id": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "hasPart": [
+        {
+          "@id": "circuits/rheo_seed_explicit.qasm"
+        },
+        {
+          "@id": "counts.json"
+        },
+        {
+          "@id": "qasm_to_thumb.py"
+        },
+        {
+          "@id": "kernels/kernel_efb7bb87.bin"
+        },
+        {
+          "@id": "kernels/kernel_5e5be050.bin"
+        },
+        {
+          "@id": "kernels/kernel_97e23032.bin"
+        },
+        {
+          "@id": "kernels/kernel_eb569441.bin"
+        },
+        {
+          "@id": "kernels/kernel_eaf3c47a.bin"
+        },
+        {
+          "@id": "kernels/kernel_e0410879.bin"
+        },
+        {
+          "@id": "kernels/kernel_c007e810.bin"
+        },
+        {
+          "@id": "kernels/kernel_cfced973.bin"
+        },
+        {
+          "@id": "kernels/kernel_3ba87909.bin"
+        },
+        {
+          "@id": "kernels/kernel_d3e59750.bin"
+        },
+        {
+          "@id": "kernels/kernel_aad59f0b.bin"
+        },
+        {
+          "@id": "kernels/kernel_043475f2.bin"
+        },
+        {
+          "@id": "kernels/kernel_82c84363.bin"
+        },
+        {
+          "@id": "kernels/kernel_9f4aa4eb.bin"
+        },
+        {
+          "@id": "kernels/kernel_c525625b.bin"
+        },
+        {
+          "@id": "kernels/kernel_5f1214a0.bin"
+        },
+        {
+          "@id": "kernels/kernel_5ffc1823.bin"
+        },
+        {
+          "@id": "kernels/kernel_062448ad.bin"
+        },
+        {
+          "@id": "kernels/kernel_a4b3b1a7.bin"
+        },
+        {
+          "@id": "kernels/kernel_5b5482f6.bin"
+        },
+        {
+          "@id": "kernels/kernel_ed8cade5.bin"
+        },
+        {
+          "@id": "kernels/kernel_2ecc5483.bin"
+        },
+        {
+          "@id": "kernels/kernel_d6d571a1.bin"
+        },
+        {
+          "@id": "kernels/kernel_738400d1.bin"
+        },
+        {
+          "@id": "kernels/kernel_33fed646.bin"
+        },
+        {
+          "@id": "kernels/kernel_f0063c05.bin"
+        },
+        {
+          "@id": "kernels/kernel_49c1b26c.bin"
+        },
+        {
+          "@id": "kernels/kernel_75ccedf5.bin"
+        },
+        {
+          "@id": "kernels/kernel_c0ab999e.bin"
+        },
+        {
+          "@id": "kernels/kernel_cc4deb14.bin"
+        },
+        {
+          "@id": "kernels/kernel_59fb7069.bin"
+        },
+        {
+          "@id": "kernels/kernel_26732e02.bin"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "#sampling"
+        },
+        {
+          "@id": "#compilation"
+        }
+      ]
+    },
+    {
+      "@id": "circuits/rheo_seed_explicit.qasm",
+      "@type": "File",
+      "name": "Circuito prior (OpenQASM 3)",
+      "encodingFormat": "application/x-qasm",
+      "sha256": "a58ba3034951835c7c8586a3e0f5a58c7c134243a566b11b20a191af2c78d8e2",
+      "contentSize": 1047
+    },
+    {
+      "@id": "counts.json",
+      "@type": "File",
+      "name": "Bitstring grezzi campionati",
+      "encodingFormat": "application/json",
+      "sha256": "b499133602dc530e3b4b30a921d51d1285e78bc68aba94b7211b11bb520d6c89",
+      "wasGeneratedBy": {
+        "@id": "#sampling"
+      }
+    },
+    {
+      "@id": "kernels/kernel_efb7bb87.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #0",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "efb7bb871d1cf61a40b6e466782bbc6028affd8008c2e00e12d15ca7e9699a99",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_5e5be050.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #1",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "5e5be050b118697792dd3405df794e19d3e34b31802468692240d37bdf0705e6",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_97e23032.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #2",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "97e23032e08b89deb383041cca163c40fcd9809c14d7484421471c4f317eddb8",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_eb569441.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #3",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "eb56944185ab502a2abd2856497ebaea7ddeef24127db856b323aab591164d0d",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_eaf3c47a.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #4",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "eaf3c47aadd6406f00bfaf9600861619f91c3162a00e9bb8f4c194f2bceddcf5",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_e0410879.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #5",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "e0410879c5aea228245617d0d91348cef58a41101c0594f8a0284a409c02710e",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_c007e810.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #6",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "c007e81022f1fe0f4817bc5f21a47e701f9349ef5fc5b14e3db78501adae4a2e",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_cfced973.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #7",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "cfced9731610a73bbd2252dfb2716ff88912a72f950db24966cd529e8f886b38",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_3ba87909.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #8",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "3ba87909ca09e10877cc6465fde02929a2dd2cede14865e423b84e3a5a106f24",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_d3e59750.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #9",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "d3e5975084ebdd0162b916467106176523eea07cbe83cb5401342e18985c0ac9",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_aad59f0b.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #10",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "aad59f0b1f70744d7cb2ac62a89424fd244b27a9baf9cd473ebba0e445087066",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_043475f2.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #11",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "043475f273265b11b3450f6cee2696529418b488fbd619ab35bb54f85715f6bb",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_82c84363.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #12",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "82c84363b9f17123e438daed3ee49615b1715a931b2382150fe667c8b17b1669",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_9f4aa4eb.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #13",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "9f4aa4eb5465080880a0378b60590524c9a4fa6cb5d3f73c69a54ba989fce8af",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_c525625b.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #14",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "c525625ba5dc0e2f2de8e788b3b70b705e381977d64e61fefa2102e417970991",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_5f1214a0.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #15",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "5f1214a063b0eb19cf296968a4593ffab830ea9cd87f7186fb784f5d9d4280e9",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_5ffc1823.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #16",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "5ffc18235a9cda395ccb6e7d8c30d4ec066f898b96842be3871b37265cfbc3cf",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_062448ad.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #17",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "062448ad5c67ac3c0041ce4ce63d2e71e031d7af1a6bd4fa748bb1d0d6df8f55",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_a4b3b1a7.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #18",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "a4b3b1a7374f0cb70b26aef189e84e5dde570676ce655e7a4cc68a02e366e45c",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_5b5482f6.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #19",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "5b5482f654a90bb7ef77f259a935f08c322637975002ebd20c6c497db2d50b39",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_ed8cade5.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #20",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "ed8cade5915c915a80f10e348a493968cebe7b234ef70677c80ba7d69cb7e9f4",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_2ecc5483.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #21",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "2ecc5483e502a65ecc87c507e5eb1b6a44437e35b0c658105e93140c885065f2",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_d6d571a1.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #22",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "d6d571a10aa05220d414a69be35c11fd6a5c88c18493effa41a13b694b26a940",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_738400d1.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #23",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "738400d120f96260b9355ef22924dbb0d5698c3c74ccbcecf1b68481cc91888f",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_33fed646.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #24",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "33fed646165c66896d1ea6056a8be330b59b75eb7a05fe88bd1892301f1ce84a",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_f0063c05.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #25",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "f0063c05030b87d43af0ecb4b24f52533abc3a1a367f8efc815b43c6563f8e2b",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_49c1b26c.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #26",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "49c1b26c3ae570fac669e888692bca769da7f2e70f3029a887a54480e88e92ab",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_75ccedf5.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #27",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "75ccedf57212a197f6efd82a3deedf6d14ac23991acdb23491fb8e54956fbd53",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_c0ab999e.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #28",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "c0ab999e008698e09de478d80bb2fdaaa2c1500823839acd97184a2ebad27fc0",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_cc4deb14.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #29",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "cc4deb149bbdabb4ae51a6edbb5b0c948c4dd65ade0244ddb659b8b702c44a82",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_59fb7069.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #30",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "59fb7069c57909286378c19bbecd8c0af1dc5cdd735e6c367abd669ae9b7e1b6",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "kernels/kernel_26732e02.bin",
+      "@type": "File",
+      "name": "Kernel Thumb #31",
+      "encodingFormat": "application/octet-stream",
+      "sha256": "26732e023ab56a82ce72f0b7c7a4357c69b47f724305c19aae9d95fc8614c752",
+      "contentSize": 18,
+      "wasGeneratedBy": {
+        "@id": "#compilation"
+      },
+      "wasDerivedFrom": {
+        "@id": "counts.json"
+      }
+    },
+    {
+      "@id": "#sampling",
+      "@type": "CreateAction",
+      "name": "Campionamento del circuito",
+      "instrument": {
+        "@id": "#device"
+      },
+      "object": {
+        "@id": "circuits/rheo_seed_explicit.qasm"
+      },
+      "result": {
+        "@id": "counts.json"
+      },
+      "agent": {
+        "@id": "#agent"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "seed",
+          "value": null
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "shots",
+          "value": 256
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "source_kind",
+          "value": "ideal"
+        }
+      ]
+    },
+    {
+      "@id": "#compilation",
+      "@type": "CreateAction",
+      "name": "Mapping bitstring -> kernel Thumb + validazione whitelist",
+      "instrument": {
+        "@id": "qasm_to_thumb.py"
+      },
+      "object": {
+        "@id": "counts.json"
+      },
+      "result": [
+        {
+          "@id": "kernels/kernel_efb7bb87.bin"
+        },
+        {
+          "@id": "kernels/kernel_5e5be050.bin"
+        },
+        {
+          "@id": "kernels/kernel_97e23032.bin"
+        },
+        {
+          "@id": "kernels/kernel_eb569441.bin"
+        },
+        {
+          "@id": "kernels/kernel_eaf3c47a.bin"
+        },
+        {
+          "@id": "kernels/kernel_e0410879.bin"
+        },
+        {
+          "@id": "kernels/kernel_c007e810.bin"
+        },
+        {
+          "@id": "kernels/kernel_cfced973.bin"
+        },
+        {
+          "@id": "kernels/kernel_3ba87909.bin"
+        },
+        {
+          "@id": "kernels/kernel_d3e59750.bin"
+        },
+        {
+          "@id": "kernels/kernel_aad59f0b.bin"
+        },
+        {
+          "@id": "kernels/kernel_043475f2.bin"
+        },
+        {
+          "@id": "kernels/kernel_82c84363.bin"
+        },
+        {
+          "@id": "kernels/kernel_9f4aa4eb.bin"
+        },
+        {
+          "@id": "kernels/kernel_c525625b.bin"
+        },
+        {
+          "@id": "kernels/kernel_5f1214a0.bin"
+        },
+        {
+          "@id": "kernels/kernel_5ffc1823.bin"
+        },
+        {
+          "@id": "kernels/kernel_062448ad.bin"
+        },
+        {
+          "@id": "kernels/kernel_a4b3b1a7.bin"
+        },
+        {
+          "@id": "kernels/kernel_5b5482f6.bin"
+        },
+        {
+          "@id": "kernels/kernel_ed8cade5.bin"
+        },
+        {
+          "@id": "kernels/kernel_2ecc5483.bin"
+        },
+        {
+          "@id": "kernels/kernel_d6d571a1.bin"
+        },
+        {
+          "@id": "kernels/kernel_738400d1.bin"
+        },
+        {
+          "@id": "kernels/kernel_33fed646.bin"
+        },
+        {
+          "@id": "kernels/kernel_f0063c05.bin"
+        },
+        {
+          "@id": "kernels/kernel_49c1b26c.bin"
+        },
+        {
+          "@id": "kernels/kernel_75ccedf5.bin"
+        },
+        {
+          "@id": "kernels/kernel_c0ab999e.bin"
+        },
+        {
+          "@id": "kernels/kernel_cc4deb14.bin"
+        },
+        {
+          "@id": "kernels/kernel_59fb7069.bin"
+        },
+        {
+          "@id": "kernels/kernel_26732e02.bin"
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "mapping_version",
+          "value": "v1"
+        }
+      ]
+    },
+    {
+      "@id": "#device",
+      "@type": "IndividualProduct",
+      "name": "statevector"
+    },
+    {
+      "@id": "qasm_to_thumb.py",
+      "@type": "SoftwareSourceCode",
+      "name": "qasm_to_thumb.py",
+      "programmingLanguage": "Python",
+      "version": "dev"
+    },
+    {
+      "@id": "#agent",
+      "@type": "Person",
+      "name": "Nicola De Blasio"
+    }
+  ]
+}

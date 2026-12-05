@@ -1,0 +1,62 @@
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[16] q;
+bit[16] c;
+
+ h q[0]; 
+ h q[1]; 
+ h q[2]; 
+ h q[3]; 
+ h q[4]; 
+ h q[5]; 
+ h q[6]; 
+ h q[7]; 
+ h q[8]; 
+ h q[9]; 
+ h q[10]; 
+ h q[11]; 
+ h q[12]; 
+ h q[13]; 
+ h q[14]; 
+ h q[15]; 
+
+cx q[0], q[1];  cx q[2], q[3];  cx q[4], q[5];  cx q[6], q[7];
+cx q[8], q[9];  cx q[10], q[11]; cx q[12], q[13]; cx q[14], q[15];
+
+ rz(pi/8) q[0]; 
+ rz(pi/8) q[1]; 
+ rz(pi/8) q[2]; 
+ rz(pi/8) q[3]; 
+ rz(pi/8) q[4]; 
+ rz(pi/8) q[5]; 
+ rz(pi/8) q[6]; 
+ rz(pi/8) q[7]; 
+ rz(pi/8) q[8]; 
+ rz(pi/8) q[9]; 
+ rz(pi/8) q[10]; 
+ rz(pi/8) q[11]; 
+ rz(pi/8) q[12]; 
+ rz(pi/8) q[13]; 
+ rz(pi/8) q[14]; 
+ rz(pi/8) q[15]; 
+ rx(pi/4) q[0]; 
+ rx(pi/4) q[1]; 
+ rx(pi/4) q[2]; 
+ rx(pi/4) q[3]; 
+ rx(pi/4) q[4]; 
+ rx(pi/4) q[5]; 
+ rx(pi/4) q[6]; 
+ rx(pi/4) q[7]; 
+ rx(pi/4) q[8]; 
+ rx(pi/4) q[9]; 
+ rx(pi/4) q[10]; 
+ rx(pi/4) q[11]; 
+ rx(pi/4) q[12]; 
+ rx(pi/4) q[13]; 
+ rx(pi/4) q[14]; 
+ rx(pi/4) q[15]; 
+
+cz q[1], q[2];  cz q[3], q[4];  cz q[5], q[6];  cz q[7], q[8];
+cz q[9], q[10]; cz q[11], q[12]; cz q[13], q[14];
+
+c = measure q;
