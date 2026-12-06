@@ -6,10 +6,10 @@ Piano di studi per meccanica quantistica + OpenQASM 3.
 
 | Fase | Cartella | Contenuto |
 |---|---|---|
-| 1 | `docs/01-fondamenta-matematiche/` | Algebra lineare, complessi, fisica classica |
-| 2 | `docs/02-meccanica-quantistica/` | Postulati, Schrödinger, spin/qubit |
-| 3 | `docs/03-circuiti-e-qasm/` | Circuiti, sintassi OpenQASM 3 |
-| 4 | `projects/` + `qasm/exercises/` | Pratica e mini-progetti |
+| 1 | `docs/01-fondamenta-matematiche/` | 
+| 2 | `docs/02-meccanica-quantistica/` | 
+| 3 | `docs/03-circuiti-e-qasm/` | 
+| 4 | `projects/` + `qasm/exercises/` | 
 
 
 ## Stato attuale
