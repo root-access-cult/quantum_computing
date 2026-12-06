@@ -5,7 +5,7 @@ Piano di studi per meccanica quantistica + OpenQASM 3.
 ## Mappa rapida
 
 | Fase | Cartella |
-|---|---|---|
+|---|---|
 | 1 | `docs/01-fondamenta-matematiche/` | 
 | 2 | `docs/02-meccanica-quantistica/` | 
 | 3 | `docs/03-circuiti-e-qasm/` | 
